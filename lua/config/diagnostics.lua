@@ -10,6 +10,9 @@ vim.diagnostic.config({
   },
   virtual_text = true,
   virtual_line = true,
+  update_in_insert = true,
+  underline = true,
+  severity_sort = true
 })
 vim.api.nvim_create_autocmd("CursorHold", {
   callback = function()
