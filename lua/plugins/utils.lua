@@ -17,8 +17,9 @@ return {
     version = "*",
     opts = {
       open_mapping = [[<c-\>]],
-      direction = "horizontal",
+      direction = "vertical",
       shell = "/usr/bin/fish",
+      size = (vim.o.columns * 0.3)
     }
   },
   {
